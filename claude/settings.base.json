@@ -39,7 +39,7 @@
     ]
   },
   "autoUpdatesChannel": "stable",
-  "theme": "dark-daltonized",
+  "theme": "auto",
   "skipAutoPermissionPrompt": true,
   "tui": "fullscreen",
   "alwaysThinkingEnabled": true,
